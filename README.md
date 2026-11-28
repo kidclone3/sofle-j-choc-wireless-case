@@ -4,7 +4,7 @@ A printable split keyboard case based on PandaKB’s Sofle-J Choc plate 2 and bo
 
 ![Preview of the modified case and switch plates](preview.png)
 
-For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left%20Capless.stl), [right capless plate](models/Switch%20Plate%20Right%20Capless.stl), and both [bottom cases](models/). The capless plates are 2.2 mm thick and follow the Wireless controller-bay recess, including its 15.61 × 12.89 mm rectangular opening. The outer seating edge fits the Sofle-J case. Files ending in `2.stl` are the earlier plates with a raised cover. GitHub can preview each STL individually. For an interactive assembly view, download [preview.html](preview.html) and open it locally. Select **Bottom cases** to see the battery pockets.
+For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left%20Capless.stl), [right capless plate](models/Switch%20Plate%20Right%20Capless.stl), and both [bottom cases](models/). The capless plates are 2.2 mm thick and follow the Wireless controller-bay recess, including its 15.61 × 12.89 mm rectangular opening. The outer seating edge fits the Sofle-J case. GitHub can preview each STL individually. For an interactive assembly view, download [preview.html](preview.html) and open it locally. Select **Bottom cases** to see the battery pockets.
 
 ## Geometry
 
@@ -15,13 +15,12 @@ For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left
 
 ## Printing
 
-The bottom cases and both pairs of plates were verified as single watertight solids and test-sliced individually in PrusaSlicer 2.9.7 on a 220 × 220 mm bed. The test used a 0.4 mm nozzle, 0.20 mm layers, 0.45 mm extrusion width, three perimeters and 15% infill.
+The four models were verified as single watertight solids and test-sliced individually in PrusaSlicer 2.9.7 on a 220 × 220 mm bed. The test used a 0.4 mm nozzle, 0.20 mm layers, 0.45 mm extrusion width, three perimeters and 15% infill.
 
 | Parts | Tested setup |
 | --- | --- |
 | Bottom cases | Flat base on the bed, battery pocket facing up. Both sliced without a stability warning with supports off. |
 | Capless switch plates | Flat in the supplied orientation. Both sliced in 11 layers with supports off and no stability warning. |
-| Raised-cover switch plates | Supplied orientation, automatic supports with a 45° threshold and a 5 mm brim. These settings cleared the bridge and adhesion warnings observed on both unsupported plates. |
 
 Physical print and assembly fit are unverified. Test one half with the intended PCB, switches, screws, battery, and cable before printing the pair.
 
