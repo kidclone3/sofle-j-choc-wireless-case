@@ -4,7 +4,7 @@ A printable split keyboard case based on PandaKB’s Sofle-J Choc plate 2 and bo
 
 ![Preview of the modified case and switch plates](preview.png)
 
-For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left%20Capless.stl), [right capless plate](models/Switch%20Plate%20Right%20Capless.stl), and both [bottom cases](models/). The capless plates are 2.2 mm thick and expose the controller bay. Files ending in `2.stl` are the earlier plates with a raised cover. GitHub can preview each STL individually. For an interactive assembly view, download [preview.html](preview.html) and open it locally. Select **Bottom cases** to see the battery pockets.
+For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left%20Capless.stl), [right capless plate](models/Switch%20Plate%20Right%20Capless.stl), and both [bottom cases](models/). The capless plates are 2.2 mm thick and follow the Wireless controller-bay recess, including its 15.61 × 12.89 mm rectangular opening. The outer seating edge fits the Sofle-J case. Files ending in `2.stl` are the earlier plates with a raised cover. GitHub can preview each STL individually. For an interactive assembly view, download [preview.html](preview.html) and open it locally. Select **Bottom cases** to see the battery pockets.
 
 ## Geometry
 
