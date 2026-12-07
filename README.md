@@ -13,6 +13,12 @@ For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left
 - The battery pocket measures 38 × 60 × 3.67 mm. Its position and orientation follow the Wireless mounting pattern. The adjacent case wall was reshaped for clearance.
 - Each bottom measures about 143.5 × 118.4 × 17.3 mm. The battery-pocket floor is nominally 1.2 mm thick and locally 0.6 mm over a foot recess.
 
+### Bottom cases for the upstream plate
+
+The [upstream-plate bottom cases](models/upstream-plate/) use Hieupham0012’s `plate_remake_choc.stl`. Use the source plate for the left half and mirror it on the X axis for the right half. The case outline follows the plate with a nominal 0.65 mm border along the key-side edges and thumb corners. The controller bay extends beside the plate.
+
+Each case has five 1.7 mm blind pilots sized for M2 threads. The digital assembly uses M2 × 10 mm screws measured under the head, with the heads seating directly on the plate. This gives about 2.0 mm of insertion into each boss and 0.67 mm of clearance to the pilot floor. Both cases sliced individually with supports off. Verify the physical screw fit and PCB layout before printing the pair. Two thumb-switch centers on the upstream plate differ from the capless plate by 1.42 mm and 3.94 mm.
+
 ## Printing
 
 The four models were verified as single watertight solids and test-sliced individually in PrusaSlicer 2.9.7 on a 220 × 220 mm bed. The test used a 0.4 mm nozzle, 0.20 mm layers, 0.45 mm extrusion width, three perimeters and 15% infill.
