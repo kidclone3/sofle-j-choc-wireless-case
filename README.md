@@ -1,34 +1,24 @@
 # Modified Sofle-J Choc wireless case
 
-A printable split keyboard case based on PandaKB’s Sofle-J Choc plate 2 and bottom cases. This variant uses the Wireless Sofle Choc mounting pattern and a mirrored battery pocket in each half.
+A printable split keyboard case based on PandaKB’s Sofle-J Choc design and fitted to Hieupham0012’s Wireless Sofle Choc switch plate.
 
-![Preview of the modified case and switch plates](preview.png)
+![Revised Sofle-J Choc bottom cases with the upstream switch plates seated](preview.png)
 
-For a full keyboard, print the [left capless plate](models/Switch%20Plate%20Left%20Capless.stl), [right capless plate](models/Switch%20Plate%20Right%20Capless.stl), and both [bottom cases](models/). The capless plates are 2.2 mm thick and follow the Wireless controller-bay recess, including its 15.61 × 12.89 mm rectangular opening. The outer seating edge fits the Sofle-J case. GitHub can preview each STL individually. For an interactive assembly view, download [preview.html](preview.html) and open it locally. Select **Bottom cases** to see the battery pockets.
+Print the [left bottom case](models/Bottom%20Case%20Left.stl) and [right bottom case](models/Bottom%20Case%20Right.stl). Use Hieupham0012’s [`plate_remake_choc.stl`](https://github.com/Hieupham0012/File-case3D-Firmware-Keyboard/blob/ceb318a732c49afb16f3a62674ef6327f8dee9ac/case%20b%C3%A0n%20ph%C3%ADm/case%20in3d%20sofle/case%20wireless%20sofle%20choc%20%2Bplate/plate_remake_choc.stl) for the left half and mirror it on the X axis in your slicer for the right half.
+
+Download [preview.html](preview.html) and open it locally for the interactive assembly view. The preview fetches the source plate from GitHub and accepts a local copy if the download is unavailable. Select **Bottom cases** to see the battery pockets.
 
 ## Geometry
 
-- Each switch plate has four round mounting holes around 2.5 mm in diameter and one elongated opening around 2.5 × 3.9 mm.
-- Each bottom has five blind screw holes and five shallow floor recesses copied from the Wireless case.
-- The battery pocket measures 38 × 60 × 3.67 mm. Its position and orientation follow the Wireless mounting pattern. The adjacent case wall was reshaped for clearance.
-- Each bottom measures about 143.5 × 118.4 × 17.3 mm. The battery-pocket floor is nominally 1.2 mm thick and locally 0.6 mm over a foot recess.
-
-### Bottom cases for the upstream plate
-
-The [upstream-plate bottom cases](models/upstream-plate/) use Hieupham0012’s `plate_remake_choc.stl`. Use the source plate for the left half and mirror it on the X axis for the right half. The case outline follows the plate with a nominal 0.65 mm border along the key-side edges and thumb corners. The controller bay extends beside the plate.
-
-Each case has five 1.7 mm blind pilots sized for M2 threads. The digital assembly uses M2 × 10 mm screws measured under the head, with the heads seating directly on the plate. This gives about 2.0 mm of insertion into each boss and 0.67 mm of clearance to the pilot floor. Both cases sliced individually with supports off. Verify the physical screw fit and PCB layout before printing the pair. Two thumb-switch centers on the upstream plate differ from the capless plate by 1.42 mm and 3.94 mm.
+- Each bottom measures about 144.8 × 113.1 × 13.9 mm. The case outline follows the plate with a nominal 0.65 mm border along the key-side edges and thumb corners. The controller bay extends beside the plate.
+- The battery pocket measures 38 × 60 × 3.67 mm. Its floor is nominally 1.2 mm thick and locally 0.6 mm over a foot recess.
+- Each case has five 1.7 mm blind pilots sized for M2 threads. In the digital assembly, M2 × 10 mm screws seat directly on the plate with about 2.0 mm of insertion into each boss and 0.67 mm of clearance to the pilot floor. Measure screw length under the head.
 
 ## Printing
 
-The four models were verified as single watertight solids and test-sliced individually in PrusaSlicer 2.9.7 on a 220 × 220 mm bed. The test used a 0.4 mm nozzle, 0.20 mm layers, 0.45 mm extrusion width, three perimeters and 15% infill.
+Both bottom cases were verified as single watertight solids and test-sliced individually in PrusaSlicer 2.9.7. Print with the flat base on the bed and the battery pocket facing up. The test used a 220 × 220 mm bed, 0.4 mm nozzle, 0.20 mm layers, 0.45 mm extrusion width, three perimeters, 15% infill and supports off.
 
-| Parts | Tested setup |
-| --- | --- |
-| Bottom cases | Flat base on the bed, battery pocket facing up. Both sliced without a stability warning with supports off. |
-| Capless switch plates | Flat in the supplied orientation. Both sliced in 11 layers with supports off and no stability warning. |
-
-Physical print and assembly fit are unverified. Test one half with the intended PCB, switches, screws, battery, and cable before printing the pair.
+Physical assembly fit is unverified. Dry-fit both thumb switches with the upstream plate and PCB, then test one half with the intended screws, battery and cable before printing the pair.
 
 ## Attribution and license
 
