@@ -4,9 +4,9 @@ A printable split keyboard case based on PandaKB’s Sofle-J Choc design and fit
 
 ![Revised Sofle-J Choc bottom cases with the upstream switch plates seated](preview.png)
 
-Print the [left bottom case](models/Bottom%20Case%20Left.stl) and [right bottom case](models/Bottom%20Case%20Right.stl). Use Hieupham0012’s [`plate_remake_choc.stl`](https://github.com/Hieupham0012/File-case3D-Firmware-Keyboard/blob/ceb318a732c49afb16f3a62674ef6327f8dee9ac/case%20b%C3%A0n%20ph%C3%ADm/case%20in3d%20sofle/case%20wireless%20sofle%20choc%20%2Bplate/plate_remake_choc.stl) for the left half and mirror it on the X axis in your slicer for the right half.
+Print the [left bottom case](models/Bottom%20Case%20Left.stl) and [right bottom case](models/Bottom%20Case%20Right.stl). Print the [left switch plate](models/Switch%20Plate%20Left.stl) and [right switch plate](models/Switch%20Plate%20Right.stl) as supplied. The right plate is already mirrored across the X axis.
 
-Download [preview.html](preview.html) and open it locally for the interactive assembly view. The preview fetches the source plate from GitHub and accepts a local copy if the download is unavailable. Select **Bottom cases** to see the battery pockets.
+Download [preview.html](preview.html) and open it locally for the offline interactive assembly view. Select **Bottom cases** to see the battery pockets.
 
 ## Geometry
 
@@ -24,4 +24,4 @@ Physical assembly fit is unverified. Dry-fit both thumb switches with the upstre
 
 The base design is the [PandaKB Sofle-J ZMK Wireless Keyboard Case](https://github.com/PandaKBLab/sofle-j-keyboard-case). This adaptation changes the mounts, battery pockets, and adjacent bottom-case geometry. The adapted models are distributed under [Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/), following the base design’s license.
 
-The Wireless case and plate used as geometry references come from [Hieupham0012’s File-case3D-Firmware-Keyboard collection](https://github.com/Hieupham0012/File-case3D-Firmware-Keyboard), in the folder `case bàn phím/case in3d sofle/case wireless sofle choc +plate`.
+The Wireless case reference and included switch plate (original left and mirrored right) come from [Hieupham0012’s File-case3D-Firmware-Keyboard collection](https://github.com/Hieupham0012/File-case3D-Firmware-Keyboard), in the folder `case bàn phím/case in3d sofle/case wireless sofle choc +plate`.
